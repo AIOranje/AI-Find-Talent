@@ -1,0 +1,91 @@
+{
+  "nav": {
+    "home": "Home",
+    "product": "Product",
+    "pricing": "Prijzen",
+    "demo": "Demo",
+    "contact": "Contact",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "title": "Vind Top Talent Sneller met AI",
+    "subtitle": "Revolutionair AI-aangedreven recruitment platform dat automatisch de perfecte kandidaten sourced, rankt en benadert.",
+    "cta_primary": "Boek Gratis Demo",
+    "cta_secondary": "Bekijk Prijzen",
+    "trusted": "Vertrouwd door 500+ bedrijven wereldwijd"
+  },
+  "value": {
+    "sourcing_title": "AI-Aangedreven Sourcing",
+    "sourcing_desc": "Ontdek en source automatisch kandidaten van 50+ platforms inclusief LinkedIn, GitHub en vacaturebanken.",
+    "ranking_title": "Slimme Kandidaat Ranking",
+    "ranking_desc": "AI algoritmes analyseren vaardigheden, ervaring en culturele fit om kandidaten te ranken op relevantie.",
+    "outreach_title": "Geautomatiseerde Outreach",
+    "outreach_desc": "Gepersonaliseerde berichten automatisch verzonden met hoge responspercentages en follow-up sequenties.",
+    "ats_title": "ATS Integratie",
+    "ats_desc": "Integreert naadloos met uw bestaande ATS en HR tools voor gestroomlijnde workflow.",
+    "diversity_title": "Diversiteit & Inclusie",
+    "diversity_desc": "Ingebouwde bias detectie en diverse kandidaat sourcing om inclusieve teams te bouwen.",
+    "compliance_title": "AVG Compliant",
+    "compliance_desc": "Volledige naleving van databeschermingsregels en kandidaat privacy rechten."
+  },
+  "social_proof": {
+    "title": "Vertrouwd door Toonaangevende Bedrijven",
+    "testimonial1": "AI FindTalent reduceerde onze time-to-hire met 75% en verbeterde de kandidaatkwaliteit aanzienlijk.",
+    "testimonial1_author": "Sarah Chen, Head of Talent bij TechCorp",
+    "testimonial2": "De AI sourcing mogelijkheden zijn ongelooflijk. We vinden kandidaten die we nooit handmatig zouden hebben ontdekt.",
+    "testimonial2_author": "Marcus Johnson, Recruiting Director bij InnovateLabs",
+    "testimonial3": "Eindelijk een recruitment tool die echt begrijpt wat we zoeken in kandidaten.",
+    "testimonial3_author": "Elena Rodriguez, VP People bij GrowthCo"
+  },
+  "how_it_works": {
+    "title": "Hoe Het Werkt",
+    "subtitle": "Drie eenvoudige stappen om uw recruitment proces te transformeren",
+    "step1_title": "Definieer Vereisten",
+    "step1_desc": "Voer functievereisten, vaardigheden en culturele voorkeuren in via onze intuïtieve interface.",
+    "step2_title": "AI Sourced & Rankt",
+    "step2_desc": "Onze AI scant 50+ platforms, vindt relevante kandidaten en rankt ze op fit score.",
+    "step3_title": "Geautomatiseerde Outreach",
+    "step3_desc": "Gepersonaliseerde berichten worden automatisch verzonden met slimme follow-up sequenties."
+  },
+  "metrics": {
+    "time_saved": "75% Tijd Bespaard",
+    "time_saved_desc": "Gemiddelde reductie in time-to-hire",
+    "response_rate": "3x Responspercentage",
+    "response_rate_desc": "Hogere kandidaat responspercentages",
+    "quality_hires": "90% Kwaliteit Hires",
+    "quality_hires_desc": "Kandidaten slagen voor eindgesprekken"
+  },
+  "security": {
+    "title": "Enterprise-Grade Beveiliging",
+    "subtitle": "Uw data en kandidaat privacy zijn onze topprioriteiten",
+    "gdpr": "AVG Compliant",
+    "gdpr_desc": "Volledige naleving van Europese databeschermingsregels",
+    "encryption": "End-to-End Encryptie",
+    "encryption_desc": "Alle data versleuteld tijdens transport en opslag",
+    "audit": "SOC 2 Gecertificeerd",
+    "audit_desc": "Regelmatige beveiligingsaudits en compliance certificeringen"
+  },
+  "cta": {
+    "title": "Klaar om Uw Hiring te Transformeren?",
+    "subtitle": "Sluit u aan bij 500+ bedrijven die al AI gebruiken om betere kandidaten sneller te vinden",
+    "button": "Start Gratis Proefperiode"
+  },
+  "footer": {
+    "product": "Product",
+    "pricing": "Prijzen",
+    "demo": "Demo",
+    "contact": "Contact",
+    "privacy": "Privacybeleid",
+    "terms": "Servicevoorwaarden",
+    "cookies": "Cookiebeleid",
+    "copyright": "© 2025 AI FindTalent. Alle rechten voorbehouden."
+  },
+  "aifindtalent.com": {
+    "limited": "Beperkte Tijd",
+    "title": "Mis Het Niet!",
+    "description": "Premium AI recruitment domein - Perfect voor uw bedrijf",
+    "sedoButton": "Koop Veilig op Sedo",
+    "contactButton": "Contact Verkoper",
+    "secure": "🔒 Veilige transactie met koperbescherming"
+  }
+}

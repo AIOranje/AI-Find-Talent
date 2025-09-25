@@ -1,0 +1,91 @@
+{
+  "nav": {
+    "home": "Home",
+    "product": "Product",
+    "pricing": "Pricing",
+    "demo": "Demo",
+    "contact": "Contact",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "title": "Find Top Talent Faster with AI",
+    "subtitle": "Revolutionary AI-powered recruitment platform that sources, ranks, and reaches out to the perfect candidates automatically.",
+    "cta_primary": "Book Free Demo",
+    "cta_secondary": "View Pricing",
+    "trusted": "Trusted by 500+ companies worldwide"
+  },
+  "value": {
+    "sourcing_title": "AI-Powered Sourcing",
+    "sourcing_desc": "Automatically discover and source candidates from 50+ platforms including LinkedIn, GitHub, and job boards.",
+    "ranking_title": "Smart Candidate Ranking",
+    "ranking_desc": "AI algorithms analyze skills, experience, and cultural fit to rank candidates by relevance.",
+    "outreach_title": "Automated Outreach",
+    "outreach_desc": "Personalized messages sent automatically with high response rates and follow-up sequences.",
+    "ats_title": "ATS Integration",
+    "ats_desc": "Seamlessly integrates with your existing ATS and HR tools for streamlined workflow.",
+    "diversity_title": "Diversity & Inclusion",
+    "diversity_desc": "Built-in bias detection and diverse candidate sourcing to build inclusive teams.",
+    "compliance_title": "GDPR Compliant",
+    "compliance_desc": "Full compliance with data protection regulations and candidate privacy rights."
+  },
+  "social_proof": {
+    "title": "Trusted by Leading Companies",
+    "testimonial1": "AI FindTalent reduced our time-to-hire by 75% and improved candidate quality significantly.",
+    "testimonial1_author": "Sarah Chen, Head of Talent at TechCorp",
+    "testimonial2": "The AI sourcing capabilities are incredible. We're finding candidates we never would have discovered manually.",
+    "testimonial2_author": "Marcus Johnson, Recruiting Director at InnovateLabs",
+    "testimonial3": "Finally, a recruitment tool that actually understands what we're looking for in candidates.",
+    "testimonial3_author": "Elena Rodriguez, VP People at GrowthCo"
+  },
+  "how_it_works": {
+    "title": "How It Works",
+    "subtitle": "Three simple steps to transform your recruitment process",
+    "step1_title": "Define Requirements",
+    "step1_desc": "Input job requirements, skills, and cultural preferences using our intuitive interface.",
+    "step2_title": "AI Sources & Ranks",
+    "step2_desc": "Our AI scans 50+ platforms, finds relevant candidates, and ranks them by fit score.",
+    "step3_title": "Automated Outreach",
+    "step3_desc": "Personalized messages are sent automatically with smart follow-up sequences."
+  },
+  "metrics": {
+    "time_saved": "75% Time Saved",
+    "time_saved_desc": "Average reduction in time-to-hire",
+    "response_rate": "3x Response Rate",
+    "response_rate_desc": "Higher candidate response rates",
+    "quality_hires": "90% Quality Hires",
+    "quality_hires_desc": "Candidates pass final interviews"
+  },
+  "security": {
+    "title": "Enterprise-Grade Security",
+    "subtitle": "Your data and candidate privacy are our top priorities",
+    "gdpr": "GDPR Compliant",
+    "gdpr_desc": "Full compliance with European data protection regulations",
+    "encryption": "End-to-End Encryption",
+    "encryption_desc": "All data encrypted in transit and at rest",
+    "audit": "SOC 2 Certified",
+    "audit_desc": "Regular security audits and compliance certifications"
+  },
+  "cta": {
+    "title": "Ready to Transform Your Hiring?",
+    "subtitle": "Join 500+ companies already using AI to find better candidates faster",
+    "button": "Start Free Trial"
+  },
+  "footer": {
+    "product": "Product",
+    "pricing": "Pricing",
+    "demo": "Demo",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "cookies": "Cookie Policy",
+    "copyright": "© 2025 AI FindTalent. All rights reserved."
+  },
+  "aifindtalent.com": {
+    "limited": "Limited Time",
+    "title": "Don't Miss Out!",
+    "description": "Premium AI recruitment domain - Perfect for your business",
+    "sedoButton": "Buy Securely on Sedo",
+    "contactButton": "Contact Seller",
+    "secure": "🔒 Secure transaction with buyer protection"
+  }
+}
